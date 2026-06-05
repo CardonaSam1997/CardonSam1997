@@ -102,25 +102,6 @@
 
 <br>
 
-
-## <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" width="30"> <b>GitHub Stats</b>
-<br>
-<br>
-
-<div align="center">  
-
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=CardonaSam1997&theme=tokyonight&hide_border=true"
-  />
-
-</div>
-
-<br>
-
------
-
-<br>
-
 ## 🤝 Let's Connect!
 
 <br>
@@ -133,9 +114,9 @@
 
 <br>
 
-<a href="mailto:TU_CORREO@gmail.com" target="_blank">
+<!-- <a href="mailto:TU_CORREO@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+</a> -->
 
 </div>
 
